@@ -1,5 +1,6 @@
-Document d'integració: [DI - Via Oberta - INE SECOPA.pdf](https://github.com/user-attachments/files/16167297/DI.-.Via.Oberta.-.INE.SECOPA.pdf)
+Document d'integració: [DI - Via Oberta - INE.pdf](https://github.com/user-attachments/files/19467176/DI.-.Via.Oberta.-.INE.pdf)
 
-Schemes: [Via Oberta - INE SECOPA - schemes.zip](https://github.com/ConsorciAOC/Via-Oberta_INE-SECOPA/files/13809481/Via.Oberta.-.INE.SECOPA.-.schemes.zip)
+Schemes: [Via Oberta - INE - schemes.zip](https://github.com/user-attachments/files/19467181/Via.Oberta.-.INE.-.schemes.zip)
+
 
 
